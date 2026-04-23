@@ -265,7 +265,7 @@ body {
 
 /* 滚动容器样式 */
 .webmain .leftside .hot .movies-scroll {
-    width: 740px;
+    width: 100%;
     overflow: hidden;
     position: relative;
 }
@@ -282,7 +282,7 @@ body {
     float: none;
     flex-shrink: 0;
     margin-top: 30px;
-    margin-left: 29px;
+    margin-left: 14px;
     width: 160px;
     border: 1px solid #d8d8d8;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -294,7 +294,7 @@ body {
 }
 
 .webmain .leftside .hot .movies .first {
-    margin-left: 2px;
+    margin-left: 10px;
 }
 
 /* 滚动控制按钮样式 */
