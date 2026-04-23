@@ -20,11 +20,10 @@
             </div>
             <ul>
                 <li class="selected"><a href="#">首页</a></li>
-                <li><a href="#">电影</a></li>
-                <li><a href="#">影院</a></li>
+                <li><a href="#movies">电影</a></li>
+                <li><a href="#cinema">影院</a></li>
                 <li><a href="#">演出</a></li>
                 <li><a href="#">榜单</a></li>
-                <li><a href="#">热点</a></li>
                 <li><a href="#">商城</a></li>
             </ul>
             <div class="app">
@@ -46,52 +45,66 @@
     <div class="webmain">
         <!-- 左侧 -->
         <div class="leftside">
-            <div class="hot">
+            <div class="hot" id="movies">
                 <div class="subtitle">
                     <h2>正在热映（12部）</h2>
                     <a href="#">全部&gt;</a>
                 </div>
-                <div class="movies">
-                    <a href="#" class="first">
-                        <img src="images/mov.jpg" alt="movies">
-                        <!-- 后续添加宽高限制 -->
-                        <div>购票</div>
-                    </a>
-                    <a href="#">
-                        <img src="images/mov2.jpg" alt="movies">
-                        <!-- 后续添加宽高限制 -->
-                        <div>购票</div>
-                    </a>
-                    <a href="#">
-                        <img src="images/mov3.jpg" alt="movies">
-                        <!-- 后续添加宽高限制 -->
-                        <div>购票</div>
-                    </a>
-                    <a href="#">
-                        <img src="images/mov4.jpg" alt="movies">
-                        <!-- 后续添加宽高限制 -->
-                        <div>购票</div>
-                    </a>
-                    <a href="#" class="first">
-                        <img src="images/mov5.jpg" alt="movies">
-                        <!-- 后续添加宽高限制 -->
-                        <div>购票</div>
-                    </a>
-                    <a href="#">
-                        <img src="images/mov6.jpg" alt="movies">
-                        <!-- 后续添加宽高限制 -->
-                        <div>购票</div>
-                    </a>
-                    <a href="#">
-                        <img src="images/mov7.jpg" alt="movies">
-                        <!-- 后续添加宽高限制 -->
-                        <div>购票</div>
-                    </a>
-                    <a href="#">
-                        <img src="images/mov8.jpg" alt="movies">
-                        <!-- 后续添加宽高限制 -->
-                        <div>购票</div>
-                    </a>
+                <div class="movies-scroll">
+                    <div class="movies">
+                        <a href="#" class="first">
+                            <img src="images/mov.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                        <a href="#">
+                            <img src="images/mov2.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                        <a href="#">
+                            <img src="images/mov3.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                        <a href="#">
+                            <img src="images/mov4.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                        <a href="#" class="first">
+                            <img src="images/mov5.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                        <a href="#">
+                            <img src="images/mov6.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                        <a href="#">
+                            <img src="images/mov7.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                        <a href="#">
+                            <img src="images/mov8.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                        <a href="#" class="first">
+                            <img src="images/mov.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                        <a href="#">
+                            <img src="images/mov2.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                        <a href="#">
+                            <img src="images/mov3.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                        <a href="#">
+                            <img src="images/mov4.jpg" alt="movies">
+                            <div>购票</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="scroll-controls">
+                    <button class="scroll-btn scroll-left">◀</button>
+                    <button class="scroll-btn scroll-right">▶</button>
                 </div>
 
             </div>
@@ -201,7 +214,213 @@
         </div>
 
     </div>
+    
+    <!-- 影院模块 -->
+    <div class="cinema-section" id="cinema">
+        <div class="typeArea">
+            <div class="section-title">
+                <h2>热门影院</h2>
+                <a href="#">查看全部影院 &gt;</a>
+            </div>
+            <div class="cinema-list">
+                <div class="cinema-item">
+                    <div class="cinema-info">
+                        <h3>北京万达影城（CBD店）</h3>
+                        <p class="cinema-address">北京市朝阳区建国路88号万达广场</p>
+                        <div class="cinema-tags">
+                            <span class="tag">IMAX</span>
+                            <span class="tag">3D</span>
+                            <span class="tag">杜比音效</span>
+                        </div>
+                    </div>
+                    <div class="cinema-price">
+                        <p class="price">¥39.9起</p>
+                        <a href="#" class="buy-btn">选座购票</a>
+                    </div>
+                </div>
+                
+                <div class="cinema-item">
+                    <div class="cinema-info">
+                        <h3>CGV影城（望京店）</h3>
+                        <p class="cinema-address">北京市朝阳区望京街9号望京SOHO</p>
+                        <div class="cinema-tags">
+                            <span class="tag">IMAX</span>
+                            <span class="tag">4DX</span>
+                            <span class="tag">VIP厅</span>
+                        </div>
+                    </div>
+                    <div class="cinema-price">
+                        <p class="price">¥45.9起</p>
+                        <a href="#" class="buy-btn">选座购票</a>
+                    </div>
+                </div>
+                
+                <div class="cinema-item">
+                    <div class="cinema-info">
+                        <h3>金逸影城（中关村店）</h3>
+                        <p class="cinema-address">北京市海淀区中关村大街19号新中关购物中心</p>
+                        <div class="cinema-tags">
+                            <span class="tag">激光IMAX</span>
+                            <span class="tag">杜比全景声</span>
+                        </div>
+                    </div>
+                    <div class="cinema-price">
+                        <p class="price">¥35.9起</p>
+                        <a href="#" class="buy-btn">选座购票</a>
+                    </div>
+                </div>
+                
+                <div class="cinema-item">
+                    <div class="cinema-info">
+                        <h3>百老汇影城（国瑞店）</h3>
+                        <p class="cinema-address">北京市东城区崇文门外大街18号国瑞城购物中心</p>
+                        <div class="cinema-tags">
+                            <span class="tag">LUXE巨幕</span>
+                            <span class="tag">RealD 3D</span>
+                        </div>
+                    </div>
+                    <div class="cinema-price">
+                        <p class="price">¥38.9起</p>
+                        <a href="#" class="buy-btn">选座购票</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 即将上映模块 -->
+    <div class="coming-soon-section">
+        <div class="typeArea">
+            <div class="section-title">
+                <h2>即将上映</h2>
+                <a href="#">查看更多 &gt;</a>
+            </div>
+            <div class="coming-soon-list">
+                <div class="coming-item">
+                    <img src="images/mov.jpg" alt="电影海报">
+                    <h3>速度与激情10</h3>
+                    <p class="release-date">2023-05-17 上映</p>
+                    <div class="movie-tags">
+                        <span class="tag">动作</span>
+                        <span class="tag">犯罪</span>
+                        <span class="tag">惊悚</span>
+                    </div>
+                    <button class="remind-btn">想看</button>
+                </div>
+                
+                <div class="coming-item">
+                    <img src="images/mov2.jpg" alt="电影海报">
+                    <h3>银河护卫队3</h3>
+                    <p class="release-date">2023-05-05 上映</p>
+                    <div class="movie-tags">
+                        <span class="tag">科幻</span>
+                        <span class="tag">冒险</span>
+                        <span class="tag">喜剧</span>
+                    </div>
+                    <button class="remind-btn">想看</button>
+                </div>
+                
+                <div class="coming-item">
+                    <img src="images/mov3.jpg" alt="电影海报">
+                    <h3>蜘蛛侠：纵横宇宙</h3>
+                    <p class="release-date">2023-06-02 上映</p>
+                    <div class="movie-tags">
+                        <span class="tag">动画</span>
+                        <span class="tag">动作</span>
+                        <span class="tag">科幻</span>
+                    </div>
+                    <button class="remind-btn">想看</button>
+                </div>
+                
+                <div class="coming-item">
+                    <img src="images/mov4.jpg" alt="电影海报">
+                    <h3>闪电侠</h3>
+                    <p class="release-date">2023-06-16 上映</p>
+                    <div class="movie-tags">
+                        <span class="tag">动作</span>
+                        <span class="tag">科幻</span>
+                        <span class="tag">冒险</span>
+                    </div>
+                    <button class="remind-btn">想看</button>
+                </div>
+                
+                <div class="coming-item">
+                    <img src="images/mov5.jpg" alt="电影海报">
+                    <h3>变形金刚：超能勇士崛起</h3>
+                    <p class="release-date">2023-06-09 上映</p>
+                    <div class="movie-tags">
+                        <span class="tag">动作</span>
+                        <span class="tag">科幻</span>
+                        <span class="tag">冒险</span>
+                    </div>
+                    <button class="remind-btn">想看</button>
+                </div>
+                
+                <div class="coming-item">
+                    <img src="images/mov6.jpg" alt="电影海报">
+                    <h3>碟中谍7：致命清算</h3>
+                    <p class="release-date">2023-07-14 上映</p>
+                    <div class="movie-tags">
+                        <span class="tag">动作</span>
+                        <span class="tag">惊悚</span>
+                        <span class="tag">冒险</span>
+                    </div>
+                    <button class="remind-btn">想看</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
     <!-- 网页底部栏 -->
+    <!-- 滚动控制脚本 -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const scrollContainer = document.querySelector('.movies-scroll');
+            const moviesList = document.querySelector('.movies');
+            const scrollLeftBtn = document.querySelector('.scroll-left');
+            const scrollRightBtn = document.querySelector('.scroll-right');
+            
+            let currentScroll = 0;
+            const scrollAmount = 600; // 每次滚动的距离
+            const maxScroll = moviesList.scrollWidth - scrollContainer.clientWidth;
+            
+            // 更新按钮状态
+            function updateButtons() {
+                scrollLeftBtn.disabled = currentScroll <= 0;
+                scrollRightBtn.disabled = currentScroll >= maxScroll;
+            }
+            
+            // 滚动到指定位置
+            function scrollTo(scrollPos) {
+                currentScroll = Math.max(0, Math.min(maxScroll, scrollPos));
+                moviesList.style.transform = `translateX(-${currentScroll}px)`;
+                updateButtons();
+            }
+            
+            // 左滚动
+            scrollLeftBtn.addEventListener('click', function() {
+                scrollTo(currentScroll - scrollAmount);
+            });
+            
+            // 右滚动
+            scrollRightBtn.addEventListener('click', function() {
+                scrollTo(currentScroll + scrollAmount);
+            });
+            
+            // 初始化按钮状态
+            updateButtons();
+            
+            // 窗口大小改变时重新计算最大滚动距离
+            window.addEventListener('resize', function() {
+                const newMaxScroll = moviesList.scrollWidth - scrollContainer.clientWidth;
+                if (newMaxScroll !== maxScroll) {
+                    currentScroll = Math.min(currentScroll, newMaxScroll);
+                    scrollTo(currentScroll);
+                }
+            });
+        });
+    </script>
+    
     <div class="foot">
         <div class="text">
             <div class="redLink">

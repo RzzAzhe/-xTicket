@@ -181,6 +181,11 @@ body {
 .webmain .leftside {
     float: left;
     width: 740px;
+    padding: 20px;
+    background-color: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-sizing: border-box;
 }
 /* 左侧栏样式结束 */
 
@@ -188,6 +193,11 @@ body {
 .webmain .rightside {
     float: right;
     width: 360px;
+    padding: 15px;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-sizing: border-box;
 }
 /* 右侧栏样式结束 */
 
@@ -233,21 +243,112 @@ body {
     line-height: 39px;
     margin-left: 64px;
 }
+
+/* 滚动容器样式 */
+.webmain .leftside .hot .movies-scroll {
+    width: 740px;
+    overflow: hidden;
+    position: relative;
+}
+
+.webmain .leftside .hot .movies {
+    display: flex;
+    flex-wrap: nowrap;
+    width: max-content;
+    margin-top: -10px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.webmain .leftside .hot .movies a {
+    float: none;
+    flex-shrink: 0;
+    margin-top: 30px;
+    margin-left: 29px;
+    width: 160px;
+    border: 1px solid #d8d8d8;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.webmain .leftside .hot .movies a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.webmain .leftside .hot .movies .first {
+    margin-left: 2px;
+}
+
+/* 滚动控制按钮样式 */
+.scroll-controls {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.scroll-btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: #ff2351;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.scroll-btn:hover {
+    background-color: #e01a46;
+    transform: scale(1.1);
+}
+
+.scroll-btn:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
 /* 热映板块样式结束 */
 
 /* 今日票房样式开始 */
+.webmain .rightside .todayMoney {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.webmain .rightside .todayMoney:last-child {
+    margin-bottom: 0;
+}
+
+.webmain .rightside .todayMoney h2 {
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ff2351;
+    margin-bottom: 15px;
+}
+
 .webmain .rightside .todayMoney .top1 {
-    width: 358px;
+    width: 100%;
     height: 80px;
-    margin-top: 20px;
-    border: 1px solid #d8d8d8;
+    margin-top: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.webmain .rightside .todayMoney .top1:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
 .webmain .rightside .todayMoney .top1 a {
     display: block;
     height: 80px;
-    width: 358px;
+    width: 100%;
 }
+
 .webmain .rightside .todayMoney .top1 a:hover {
     background-color: #f7f7f7;
 }
@@ -280,20 +381,26 @@ body {
 }
 
 .webmain .rightside .todayMoney ul {
-    margin-top: 10px;
-    margin-bottom: 28px;
-    height: 220px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: auto;
+    border-top: 1px dashed #e0e0e0;
+    padding-top: 10px;
 }
 
 .webmain .rightside .todayMoney ul li a {
     float: left;
-    width: 360px;
+    width: 100%;
     height: 55px;
     line-height: 55px;
+    padding: 0 10px;
+    box-sizing: border-box;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
 }
 
 .webmain .rightside .todayMoney ul li a:hover {
-    background-color: #f7f7f7;
+    background-color: #fff5f7;
 }
 
 .webmain .rightside .todayMoney ul li  .num,
@@ -311,25 +418,32 @@ ul li h3,
 
 .webmain .rightside .todayMoney ul li .top3 {
     color: #ff2351;
+    font-weight: bold;
 }
 
 .webmain .rightside .todayMoney ul li h3 {
-    width: 255px;
+    width: calc(100% - 105px);
     font-weight: 400;
     font-size: 16px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .webmain .rightside .todayMoney ul li .money {
     color: #ff2351;
     width: 80px;
     text-align: right;
+    font-weight: 500;
 }
 
 .webmain .rightside .todayMoney .todayBigP {
-    width: 358px;
+    width: 100%;
     height: 100px;
-    border: 1px solid #d8d8d8;
-    margin-bottom: 40px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    margin-bottom: 0;
+    overflow: hidden;
 }
 
 .webmain .rightside .todayMoney .todayBigP .text {
@@ -342,13 +456,16 @@ ul li h3,
     text-align: center;
     line-height: 40px;
     letter-spacing: 2px;
+    font-weight: 500;
 }
 
 .webmain .rightside .todayMoney .todayBigP .info {
     float: left;
-    width: 318px;
+    width: calc(100% - 40px);
     height: 100px;
-    background-color: #fdfdfd;
+    background-color: #fafafa;
+    padding: 10px;
+    box-sizing: border-box;
 }
 
 .webmain .rightside .todayMoney .todayBigP .info .detail {
@@ -362,25 +479,39 @@ ul li h3,
     bottom: 0;
     font-style: normal;
     font-size: 32px;
+    color: #ff2351;
+    font-weight: bold;
 }
 
 .webmain .rightside .todayMoney .todayBigP .info .detail p {
     position: absolute;
     left: 78px;
     bottom: 5px;
+    color: #666;
 }
 
 .webmain .rightside .todayMoney .todayBigP .info .detail a {
     position: absolute;
     right: 15px;
-    top: 20px;
-    color: #ff2351;
+    top: 15px;
+    color: #fff;
+    background-color: #ff2351;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    transition: background-color 0.3s ease;
+}
+
+.webmain .rightside .todayMoney .todayBigP .info .detail a:hover {
+    background-color: #e01a46;
 }
 
 .webmain .rightside .todayMoney .todayBigP .info .time {
-    font-size: 14px;
+    font-size: 12px;
     color: #999999;
-    margin: 10px 15px;
+    margin: 10px 15px 0 15px;
+    padding-top: 5px;
+    border-top: 1px solid #e0e0e0;
 }
 /* 今日票房样式结束 */
 
@@ -413,4 +544,206 @@ a {
 
 .foot .redLink a {
     color: #ff2351;
+}
+
+/* 影院模块样式 */
+.cinema-section {
+    width: 100%;
+    padding: 40px 0;
+    background-color: #fafafa;
+    margin-top: 40px;
+}
+
+.cinema-section .typeArea {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    position: relative;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ff2351;
+}
+
+.section-title h2 {
+    display: inline;
+    font-size: 26px;
+    font-weight: 400;
+    color: #333;
+}
+
+.section-title a {
+    position: absolute;
+    right: 0;
+    line-height: 35px;
+    color: #ff2351;
+    font-size: 14px;
+}
+
+.section-title a:hover {
+    text-decoration: underline;
+}
+
+.cinema-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cinema-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.cinema-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.cinema-info h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.cinema-address {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.cinema-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    padding: 3px 10px;
+    background-color: #fff5f7;
+    color: #ff2351;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid #ffcccc;
+}
+
+.cinema-price {
+    text-align: right;
+}
+
+.cinema-price .price {
+    font-size: 20px;
+    color: #ff2351;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.buy-btn {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: #ff2351;
+    color: #fff;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+.buy-btn:hover {
+    background-color: #e01a46;
+    color: #fff;
+}
+
+/* 即将上映模块样式 */
+.coming-soon-section {
+    width: 100%;
+    padding: 40px 0;
+    background-color: #fff;
+}
+
+.coming-soon-section .typeArea {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.coming-soon-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.coming-item {
+    width: calc((100% - 100px) / 6);
+    background-color: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.coming-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+.coming-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.coming-item h3 {
+    font-size: 14px;
+    color: #333;
+    padding: 10px 10px 5px 10px;
+    font-weight: 500;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.release-date {
+    font-size: 12px;
+    color: #999;
+    padding: 0 10px 10px 10px;
+}
+
+.movie-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 0 10px 10px 10px;
+}
+
+.movie-tags .tag {
+    font-size: 10px;
+    padding: 2px 6px;
+}
+
+.remind-btn {
+    width: calc(100% - 20px);
+    margin: 0 10px 10px 10px;
+    padding: 6px 0;
+    background-color: #fff;
+    color: #ff2351;
+    border: 1px solid #ff2351;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.remind-btn:hover {
+    background-color: #ff2351;
+    color: #fff;
 }
